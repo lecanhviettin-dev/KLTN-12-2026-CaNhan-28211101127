@@ -1,0 +1,25 @@
+# Môi trường & Biến bí mật (Tuyệt đối không đẩy lên GitHub)
+.env
+.env.*
+!.env.example
+
+# Python Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# ReactJS Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Tệp hệ thống & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

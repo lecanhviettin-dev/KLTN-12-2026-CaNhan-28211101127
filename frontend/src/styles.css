@@ -1,0 +1,28 @@
+:root {
+  font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif !important;
+}
+
+button,
+input,
+textarea,
+select,
+option {
+  font: inherit;
+  text-rendering: inherit;
+  -webkit-font-smoothing: inherit;
+}
