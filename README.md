@@ -17,7 +17,10 @@ Mã OTP: 123456
 
 ## Giới thiệu
 
-Furniture AI Store là ứng dụng thương mại điện tử nội thất, gồm cửa hàng dành cho khách hàng và các phân hệ vận hành nội bộ. Khách có thể tìm sản phẩm theo từ khóa, phong cách, danh mục và giá; xem gợi ý bằng AI; quản lý giỏ hàng, đặt hàng, thanh toán và theo dõi giao nhận. Nhân viên có các giao diện riêng cho chăm sóc khách hàng, kho vận và quản trị.
+**Furniture AI Store** là nền tảng thương mại điện tử chuyên biệt cho lĩnh vực nội thất, kết hợp trải nghiệm mua sắm trực tuyến thông minh với hệ thống quản trị vận hành khép kín. Hệ thống được thiết kế theo mô hình phân quyền chặt chẽ, đáp ứng trọn vẹn nghiệp vụ cho cả khách hàng lẫn đội ngũ vận hành nội bộ:
+
+* **Phân hệ Cửa hàng (Dành cho Khách hàng):** Hỗ trợ tra cứu sản phẩm đa chiều (theo từ khóa, danh mục, phong cách thiết kế, khoảng giá) và tích hợp **AI gợi ý thông minh** dựa trên thị hiếu và hình ảnh. Khách hàng có thể quản lý giỏ hàng, đặt mua, thanh toán trực tuyến qua cổng **VNPAY** và theo dõi hành trình giao nhận tự động qua **Giao Hàng Nhanh (GHN)**.
+* **Phân hệ Vận hành nội bộ (Dành cho Nhân viên & Quản trị viên):** Cung cấp không gian làm việc chuyên biệt theo từng vai trò nghiệp vụ, bao gồm **Chăm sóc khách hàng** (tư vấn trực tuyến, xử lý đánh giá), **Quản lý kho vận** (nhập xuất tồn, điều phối đơn hàng) và **Quản trị hệ thống** (thống kê doanh thu, kê khai thuế và kiểm soát toàn diện).
 
 ## Chức năng
 
