@@ -184,11 +184,10 @@ Chạy tại thư mục tương ứng:
 
 | Thư mục | Lệnh | Mục đích |
 |---|---|---|
-| `backend/` | `python -m uvicorn main:app --reload --host 127.0.0.1 --port 8005` | Chạy API ở chế độ phát triển |
-| `frontend/` | `npm run dev` | Chạy Vite |
-| `frontend/` | `npm run build` | Build frontend production |
-| `frontend/` | `npm run lint` | Chạy ESLint |
-| `frontend/` | `npm run preview` | Xem thử frontend đã build |
+| `backend/` | `cd C:\KLTN\furniture-ai-ecommerce\backend` | Di chuyển vào backend |
+| `backend/` | `python main.py` | Chạy backend |
+| `frontend/` | `cd C:\KLTN\furniture-ai-ecommerce\frontend` | Di chuyển vào frontend |
+| `frontend/` | `npm run dev` | chạy frontend |
 
 `frontend/package.json` không khai báo script kiểm thử tự động; backend cũng chưa khai báo bộ lệnh test chung trong `requirements.txt`.
 
